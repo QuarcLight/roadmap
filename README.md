@@ -49,4 +49,4 @@
 - [Performance methodology](PERFORMANCE.md) — how measurements will be made.
 - [Technical development changelog](CHANGELOG.md) — recorded engineering milestones.
 
-The launcher code is source-available under [PolyForm Noncommercial 1.0.0](https://github.com/QuarcLight/QuarcLight/blob/main/LICENSE). Noncommercial forks are subject to the license and brand policy. Commercial use outside it requires separate authorization. QuarcLight is independent of Mojang and Microsoft.
+The launcher code is source-available under [PolyForm Noncommercial 1.0.0](https://github.com/QuarcLight/QuarcLight/blob/main/LICENSE). Noncommercial forks are subject to the license and brand policy. Commercial use outside it requires separate authorization. **Commercial server operators and partners:** contact the team through the [official Discord](https://discord.gg/8RdsDNWYTj) to discuss commercial licensing. Use the private /contact command in Discord. QuarcLight is independent of Mojang and Microsoft.
