@@ -1,18 +1,26 @@
-# QuarcLight — public roadmap
+<div align="center">
+  <img src="assets/quarclight-banner.png" alt="QuarcLight" width="100%" />
+  <h1>QuarcLight · Product Roadmap</h1>
+  <p><strong>Pre-alpha / Foundation</strong> · <a href="https://discord.gg/8RdsDNWYTj">Official Discord</a> · <a href="https://github.com/QuarcLight/QuarcLight">Source</a></p>
+</div>
+
+---
 
 QuarcLight is an independent Minecraft: Java Edition launcher in development. The aim is a fast, carefully designed local-first experience with reliable installation, reversible updates and safer world management.
 
 **Current stage: pre-alpha / foundation.** There is no public build or release date yet. All milestones are plans, not shipped features.
 
+## Release milestones
+
 | Milestone | Planned scope | Release gate |
 |---|---|---|
-| Foundation | Native launcher core, local profiles, reproducible CI, design system | Reviewed build and tests |
-| Internal MVP | Install and launch a supported vanilla version with a legitimate Minecraft entitlement, Java discovery, download verification, clear errors | Complete end-to-end launch and recovery tests |
-| Invited alpha | Modpack installation and migration from supported launchers, update previews, rollback, local world snapshots | Verified restore and interruption recovery, no known critical data-loss issues |
-| Public beta | Broader tested game versions/platforms, accessible UI, pack tools, signed distribution | Published support matrix, reproducible performance measurements and tested rollback |
-| Stable | Reliable everyday launcher, documentation, support and maintenance | Explicit release review |
+| ◈ **Foundation** | Native launcher core, local profiles, reproducible CI, design system | Reviewed build and tests |
+| 02 · **Internal MVP** | Install and launch a supported vanilla version with a legitimate Minecraft entitlement, Java discovery, download verification, clear errors | Complete end-to-end launch and recovery tests |
+| 03 · **Invited alpha** | Modpack installation and migration from supported launchers, update previews, rollback, local world snapshots | Verified restore and interruption recovery, no known critical data-loss issues |
+| 04 · **Public beta** | Broader tested game versions/platforms, accessible UI, pack tools, signed distribution | Published support matrix, reproducible performance measurements and tested rollback |
+| 05 · **Stable** | Reliable everyday launcher, documentation, support and maintenance | Explicit release review |
 
-## Longer-term exploration
+## Product directions
 
 - World history: local snapshots and restore points, optional versioned workflows.
 - Creator workflows: pack manifests, compatibility checks and controlled export/import.
@@ -36,3 +44,8 @@ Proposed native extensions (working names, to be validated):
 Development gates: specify formats and schema migration; implement atomic writes and content verification; test safe archive extraction, corrupted and interrupted writes, cross-platform imports/exports; benchmark space use and startup vs existing layouts. Credentials and private keys must never be stored in shareable packages. Prefer documented, interoperable formats rather than vendor lock-in. File associations, extension names and exact storage design are provisional until validated.
 
 Roadmap priorities can change based on testing and community feedback. No AI features are planned. The [launcher source](https://github.com/QuarcLight/QuarcLight) is available under PolyForm Noncommercial 1.0.0. Development infrastructure, signing keys and private user data remain private.
+
+
+## Join the community
+
+[Official Discord](https://discord.gg/8RdsDNWYTj) is the central place for announcements, support, community discussion and early testing. GitHub is the technical home for source, roadmap and issues.

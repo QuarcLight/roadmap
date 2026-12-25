@@ -1,19 +1,52 @@
-<p align="center"><img src="assets/quarclight-banner.png" alt="QuarcLight" width="720"></p>
+<div align="center">
+  <img src="assets/quarclight-banner.png" alt="QuarcLight" width="100%" />
+  <h1>QuarcLight Roadmap</h1>
+  <p><strong>From a small foundation to a next-generation Minecraft launcher.</strong></p>
+  <p>Public planning, transparent milestones, technical direction and measurable release gates.</p>
+  <p>
+    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/stage-pre--alpha-16CAE5?style=for-the-badge&labelColor=0D1017" alt="Pre-alpha" /></a>
+    <a href="https://github.com/QuarcLight/QuarcLight"><img src="https://img.shields.io/badge/source-available-FBEFDC?style=for-the-badge&labelColor=0D1017" alt="Public source" /></a>
+    <a href="https://discord.gg/8RdsDNWYTj"><img src="https://img.shields.io/badge/Discord-join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0D1017" alt="Join the official Discord" /></a>
+  </p>
+  <p><a href="ROADMAP.md">Roadmap</a> · <a href="PERFORMANCE.md">Performance</a> · <a href="CHANGELOG.md">Development log</a> · <a href="https://github.com/QuarcLight/QuarcLight">Source code</a></p>
+</div>
 
-# QuarcLight
+---
 
-A next-generation independent Minecraft Java Edition launcher, built around a modern interface, performance and safer management of games, modpacks, and worlds.
+> [!IMPORTANT]
+> **QuarcLight is in pre-alpha.** The current foundation is a Rust workspace and diagnostic CLI; no public playable launcher or release date exists. The roadmap describes intended development, not implemented features.
 
-**Pre-alpha:** under development. No download or release date is available yet.
+## The route to release
 
-## Follow development
+| Stage | Goal | Gate |
+| :---: | :--- | :--- |
+| ◈ **Foundation** | Rust core, architecture, design system and engineering checks | Reviewed build and tests |
+| 02 **MVP** | Verified installation and launch | End-to-end launch and recovery |
+| 03 **Invited alpha** | Instances, modpacks, snapshots and migration | Verified restore and error recovery |
+| 04 **Public beta** | Broader compatibility, accessible UI, signed releases | Tested platforms, rollback and measured performance |
+| 05 **Stable** | Reliable daily launcher and maintainability | Explicit release review |
 
-- [Public roadmap](ROADMAP.md) — planned milestones and scope.
-- [Discussions](https://github.com/QuarcLight/roadmap/discussions) — ideas, questions and community feedback.
-- [Issues](https://github.com/QuarcLight/roadmap/issues) — concrete feature requests and reproducible problems.
-- [Development changelog](CHANGELOG.md) — verified progress and future release notes.
-- [Performance](PERFORMANCE.md) — planned benchmark methodology and results when available.
+[Explore the full roadmap →](ROADMAP.md)
 
-The [launcher source code](https://github.com/QuarcLight/QuarcLight) is publicly available under [PolyForm Noncommercial 1.0.0](https://github.com/QuarcLight/QuarcLight/blob/main/LICENSE). Noncommercial forks are allowed under the license; official brand rights and commercial licensing are separate. This is source-available, not OSI-approved open source. This repository hosts project information and community feedback. We do not represent Mojang or Microsoft.
+## Four areas of development
 
-Please follow the [community guidelines](CODE_OF_CONDUCT.md).
+<table>
+<tr>
+<td width="50%"><strong>⚡ Performance</strong><br />Measured startup, memory, storage and downloads.</td>
+<td width="50%"><strong>◈ QLFS & worlds</strong><br />A planned virtual storage layer, native formats, version history and recovery.</td>
+</tr>
+<tr>
+<td><strong>✦ Player experience</strong><br />Modern interface, accessibility and predictable instance management.</td>
+<td><strong>🛡️ Secure distribution</strong><br />Integrity checks, protected development, signed official releases and privacy.</td>
+</tr>
+</table>
+
+## Project links
+
+- **[Official Discord](https://discord.gg/8RdsDNWYTj)** — the single official hub for project announcements, support, community discussion, events and early testing. Follow news and choose notification roles there.
+- [Launcher source code](https://github.com/QuarcLight/QuarcLight) — public source and technical issues.
+- [Roadmap](ROADMAP.md) — current planned milestones and QLFS direction.
+- [Performance methodology](PERFORMANCE.md) — how measurements will be made.
+- [Technical development changelog](CHANGELOG.md) — recorded engineering milestones.
+
+The launcher code is source-available under [PolyForm Noncommercial 1.0.0](https://github.com/QuarcLight/QuarcLight/blob/main/LICENSE). Noncommercial forks are subject to the license and brand policy. Commercial use outside it requires separate authorization. QuarcLight is independent of Mojang and Microsoft.
