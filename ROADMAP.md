@@ -35,4 +35,4 @@ Proposed native extensions (working names, to be validated):
 
 Development gates: specify formats and schema migration; implement atomic writes and content verification; test safe archive extraction, corrupted and interrupted writes, cross-platform imports/exports; benchmark space use and startup vs existing layouts. Credentials and private keys must never be stored in shareable packages. Prefer documented, interoperable formats rather than vendor lock-in. File associations, extension names and exact storage design are provisional until validated.
 
-Roadmap priorities can change based on testing and community feedback. No AI features are planned. We will publish progress without exposing private source code.
+Roadmap priorities can change based on testing and community feedback. No AI features are planned. The [launcher source](https://github.com/QuarcLight/QuarcLight) is available under PolyForm Noncommercial 1.0.0. Development infrastructure, signing keys and private user data remain private.
