@@ -29,7 +29,7 @@ Archive support does not yet mean a complete modpack installer or compatibility 
 
 ## Evidence, not marketing claims
 
-The latest checked internal development revision completed:
+The internal development revision covered by the 27 December preview completed:
 
 | Verification | Result |
 | :--- | ---: |
@@ -51,6 +51,27 @@ Two approved public test-world fixtures were restored byte-for-byte: 20 original
 - A pure QLGC format round-trip checked **100,000 logical descriptors** (4,000,148 encoded bytes) in **0.30 seconds** in a release test. This did not allocate 100,000 physical files.
 
 These are individual lab measurements under a specific workload. They are not comparisons against other launchers, in-game FPS claims, or guarantees for real-world storage sizes.
+
+## 28 December 2026 — WorldGit research update
+
+We're working toward bringing WorldGit into the game itself, rather than limiting world history to the launcher.
+
+In an isolated Minecraft Java Edition 1.21.5 dedicated-server experiment, a saved world was staged while the server remained running. After the original world was changed, an encrypted QLFS round-trip restored the earlier state into a separate directory. A second isolated server opened the restored world and verified the original block marker.
+
+The encrypted round-trip covered **34 files (6,979,851 bytes)**. Capture and restoration both completed successfully, and the source was unchanged by the QLFS round-trip. The experiment had no connected players; it does not establish reliable snapshots during active single-player gameplay or support for every Minecraft version.
+
+### Quarc Runtime (planned)
+
+The goal is a launcher-managed client component with a native in-game WorldGit screen:
+
+- Create a snapshot, inspect world history and restore an independent copy.
+- Access the same history from the launcher and the game.
+- Keep storage, verification and recovery in the Rust core, outside the game's JVM.
+- Use version-specific, lightweight game adapters rather than a separate storage engine for each release.
+
+Performance will be measured separately for game frame times, save coordination and snapshot processing. Compatibility and live-save correctness must be proven for each supported version before enabling the feature.
+
+**Status:** research and internal testing, not a released feature. No in-game menu or interactive live-snapshot support is being announced as complete.
 
 ## Why it matters
 
