@@ -14,7 +14,7 @@
 ---
 
 > [!IMPORTANT]
-> **QuarcLight is in pre-alpha.** The current foundation is a Rust workspace and diagnostic CLI; no public playable launcher or release date exists. The roadmap describes intended development, not implemented features.
+> **QuarcLight is in pre-alpha.** The current foundation is a Rust workspace and diagnostic CLI; no public playable launcher or release date exists. The roadmap describes intended development. Internally tested components are distinguished from released features in the [QLFS technical preview](QLFS-TECHNICAL-PREVIEW.md).
 
 ## The route to release
 
@@ -33,7 +33,7 @@
 <table>
 <tr>
 <td width="50%"><strong>⚡ Performance</strong><br />Measured startup, memory, storage and downloads.</td>
-<td width="50%"><strong>◈ QLFS & worlds</strong><br />A planned virtual storage layer, native formats, version history and recovery.</td>
+<td width="50%"><strong>◈ QLFS & worlds</strong><br />An internally tested storage foundation, native formats, version history and recovery. [Technical preview](QLFS-TECHNICAL-PREVIEW.md).</td>
 </tr>
 <tr>
 <td><strong>✦ Player experience</strong><br />Modern interface, accessibility and predictable instance management.</td>

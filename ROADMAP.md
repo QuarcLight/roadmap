@@ -8,7 +8,7 @@
 
 QuarcLight is an independent Minecraft: Java Edition launcher in development. The aim is a fast, carefully designed local-first experience with reliable installation, reversible updates and safer world management.
 
-**Current stage: pre-alpha / foundation.** There is no public build or release date yet. All milestones are plans, not shipped features.
+**Current stage: pre-alpha / foundation.** There is no public build or release date yet. Release milestones remain plans, not shipped features. For verified internal storage prototypes, see the [QLFS technical preview](QLFS-TECHNICAL-PREVIEW.md).
 
 ## Release milestones
 
@@ -29,7 +29,7 @@ QuarcLight is an independent Minecraft: Java Edition launcher in development. Th
 
 ## Planned QuarcLight File System (QLFS) and native file formats
 
-QuarcLight plans its own cross-platform **virtual file system / storage layer** for launcher-managed content, built on the host OS filesystem. QLFS is a working name, not an implemented or kernel-level disk filesystem. The design will use versioned manifests, content-addressed deduplication, transactional updates, integrity verification and isolated profiles/worlds. Snapshots and rollback must work safely after interruptions. Minecraft will still receive ordinary compatible game files; users will retain import/export and recovery options.
+QuarcLight plans its own cross-platform **virtual file system / storage layer** for launcher-managed content, built on the host OS filesystem. QLFS is an application-level storage foundation with internally tested Rust prototypes; it is not a released or kernel-level disk filesystem. The design will use versioned manifests, content-addressed deduplication, transactional updates, integrity verification and isolated profiles/worlds. Snapshots and rollback must work safely after interruptions. Minecraft will still receive ordinary compatible game files; users will retain import/export and recovery options.
 
 Proposed native extensions (working names, to be validated):
 

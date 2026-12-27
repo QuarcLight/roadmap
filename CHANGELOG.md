@@ -2,6 +2,12 @@
 
 This log records verified project milestones. It is not a list of released launcher features.
 
+## 2026-12-27 — QLFS technical preview
+
+- Published an engineering progress overview covering internally tested Rust storage, native formats, WorldGit, Fsck and read-only GC planning.
+- Recorded scoped fault-injection, integrity and performance evidence, plus remaining safety and release gates.
+- [Read the QLFS technical preview](QLFS-TECHNICAL-PREVIEW.md). Development implementation remains unreleased.
+
 ## 2026-12-25 — Foundation
 
 - Established a private development repository and a public roadmap.
